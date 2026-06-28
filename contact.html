@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | NatureStore</title>
+    <meta name="description" content="Contact NatureStore.">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"><span>N</span>NatureStore</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-heading">
+        <p class="eyebrow">Talk to us</p>
+        <h1>Contact the seller</h1>
+        <p>Replace these contact details with your real email, WhatsApp number, and social links.</p>
+      </section>
+
+      <section class="contact-section">
+        <div class="contact-card">
+          <h2>Contact details</h2>
+          <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+          <p>WhatsApp: <a href="https://wa.me/10000000000">+1 000 000 0000</a></p>
+          <p>Instagram: <a href="https://instagram.com/" target="_blank" rel="noopener">@yourstore</a></p>
+        </div>
+        <form class="contact-form" name="contact" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="contact">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="I want to order..." required></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>NatureStore</strong> - Ready to answer customer questions.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
